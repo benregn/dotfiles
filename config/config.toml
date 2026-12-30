@@ -1,0 +1,15 @@
+[tools]
+
+[bootstrap.packages]
+
+[dotfiles]
+"~/.config/mise" = { mode = "track" }
+"~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"' }
+"~/.zshrc" = { mode = "track" }
+
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[bootstrap.mise_shell_activate]
+zprofile = "shims"
+
