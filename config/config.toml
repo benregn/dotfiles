@@ -3,6 +3,7 @@ gh = "latest"
 pi = "latest"
 
 [bootstrap.packages]
+"brew:git" = "latest"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
