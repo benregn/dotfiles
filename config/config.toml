@@ -1,0 +1,14 @@
+[tools]
+
+[bootstrap.packages]
+
+[dotfiles]
+"~/.config/mise" = { mode = "track" }
+"~/.zshrc" = { mode = "track" }
+
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[bootstrap.mise_shell_activate]
+zprofile = "shims"
+
