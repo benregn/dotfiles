@@ -13,6 +13,7 @@ pi = "latest"
 "brew-cask:signal" = "latest"
 "brew-cask:tailscale-app" = "latest"
 "brew-cask:zed" = "latest"
+"brew:mas" = "latest"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
