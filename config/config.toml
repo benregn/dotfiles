@@ -1,5 +1,6 @@
 [tools]
 gh = "latest"
+pi = "latest"
 
 [bootstrap.packages]
 
