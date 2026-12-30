@@ -10,6 +10,9 @@ pi = "latest"
 "brew-cask:pi-roam" = "latest"
 "brew-cask:tinycast" = "latest"
 "brew-cask:rex-app" = "latest"
+"brew-cask:signal" = "latest"
+"brew-cask:tailscale-app" = "latest"
+"brew-cask:zed" = "latest"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
