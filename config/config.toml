@@ -4,6 +4,11 @@ pi = "latest"
 
 [bootstrap.packages]
 "brew:git" = "latest"
+"brew-cask:cra" = "latest"
+"brew-cask:proton-drive" = "latest"
+"brew-cask:proton-pass" = "latest"
+"brew-cask:pi-roam" = "latest"
+"brew-cask:tinycast" = "latest"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
