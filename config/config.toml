@@ -15,6 +15,7 @@ pi = "latest"
 "brew-cask:zed" = "latest"
 "brew:mas" = "latest"
 "mas:937984704" = "latest"
+"brew:tailscale" = "latest"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
