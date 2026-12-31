@@ -3,12 +3,14 @@ gh = "latest"
 node = "26"
 pi = "latest"
 rg = "latest"
+"npm:boxery-vm" = "latest"
 
 [bootstrap.packages]
 "brew:git" = "latest"
 "brew-cask:cra" = "latest"
 "brew-cask:proton-drive" = "latest"
 "brew-cask:proton-pass" = "latest"
+"brew-cask:proton-mail" = "latest"
 "brew-cask:pi-roam" = "latest"
 "brew-cask:tinycast" = "latest"
 "brew-cask:rex-app" = "latest"
@@ -18,6 +20,8 @@ rg = "latest"
 "brew:mas" = "latest"
 "mas:937984704" = "latest"
 "brew:tailscale" = "latest"
+"brew:jq" = "latest"
+"brew:lima" = "latest"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
