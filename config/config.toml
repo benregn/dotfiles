@@ -1,6 +1,8 @@
 [tools]
 gh = "latest"
+node = "26"
 pi = "latest"
+rg = "latest"
 
 [bootstrap.packages]
 "brew:git" = "latest"
@@ -27,4 +29,3 @@ builtin = "history-watch"
 
 [bootstrap.mise_shell_activate]
 zprofile = "shims"
-
